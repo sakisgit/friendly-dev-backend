@@ -3,6 +3,7 @@ services:
     name: friendly-dev-backend
     runtime: node
     plan: free
+    rootDir: friendly-dev-backend
     buildCommand: npm install && npm run build
     startCommand: npm start
     envVars:
