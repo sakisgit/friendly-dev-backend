@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: friendly-dev-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 24.13.0
+      - key: NODE_ENV
+        value: production
+      # Add your environment variables here
+      # - key: DATABASE_URL
+      #   sync: false
+      # - key: APP_KEYS
+      #   sync: false
